@@ -7,9 +7,16 @@
 
 > **AetherNet**, kablosuz ağ adaptörlerinizi, aktif bağlantılarınızı, kayıtlı profillerinizi ve çevrenizdeki WiFi ortamını görüntüleyip yönetmenizi sağlayan; ağ tanılamaları, yerel cihaz envanteri, coğrafi konum görünümü, güvenlik analizleri, AI sağlayıcıları ve yetki onaylı pentest araç entegrasyonlarını tek bir PySide6 masaüstü arayüzünde toplayan ağ yönetim hub'ıdır.
 
+<p>
+  <a href="#türkçe-dokümantasyon"><img src="assets/flag_tr.svg" alt="Türkçe" width="22" height="15" valign="middle" /> <strong>Türkçe</strong></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#english-documentation"><img src="assets/flag_gb.svg" alt="English" width="22" height="15" valign="middle" /> <strong>English</strong></a>
+</p>
+
 ---
 
-## 🇹🇷 Türkçe Dokümantasyon
+<a id="türkçe-dokümantasyon"></a>
+## <img src="assets/flag_tr.svg" alt="Türkçe" width="28" height="19" valign="middle" /> Türkçe Dokümantasyon
 
 ### 📸 Ekran Görüntüleri (UI Previews)
 
@@ -198,7 +205,8 @@ Bu proje **[MrSpy00](https://github.com/MrSpy00)** tarafından geliştirilmişti
 ---
 ---
 
-## 🇬🇧 English Documentation
+<a id="english-documentation"></a>
+## <img src="assets/flag_gb.svg" alt="English" width="28" height="19" valign="middle" /> English Documentation
 
 ### 📸 User Interface Previews
 

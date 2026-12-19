@@ -54,3 +54,11 @@ config.user.yaml
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Node tooling (if web assets are added later)
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
